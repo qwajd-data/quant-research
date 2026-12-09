@@ -1,0 +1,589 @@
+{
+  "momentum": {
+    "table": {
+      "12-1 momentum, top 5 \u00b7 In-sample 2006-2015": {
+        "CAGR": 0.115287,
+        "Vol": 0.133964,
+        "Sharpe": 0.802123,
+        "Sortino": 1.335418,
+        "MaxDD": -0.210928,
+        "Skew": -0.15574,
+        "Months": 120.0,
+        "Alpha(ann)": 0.064479,
+        "Alpha t(NW)": 1.953471,
+        "Beta": 0.61021,
+        "Beta t(NW)": 5.210597,
+        "Turnover/yr": 2.662185
+      },
+      "SPY \u00b7 In-sample 2006-2015": {
+        "CAGR": 0.072324,
+        "Vol": 0.150384,
+        "Sharpe": 0.467525,
+        "Sortino": 0.667136,
+        "MaxDD": -0.507848,
+        "Skew": -0.743341,
+        "Months": 120.0
+      },
+      "12-1 momentum, top 5 \u00b7 Out-of-sample 2016-2026": {
+        "CAGR": 0.109942,
+        "Vol": 0.131464,
+        "Sharpe": 0.68669,
+        "Sortino": 1.068823,
+        "MaxDD": -0.151202,
+        "Skew": -0.356969,
+        "Months": 131.0,
+        "Alpha(ann)": 0.000328,
+        "Alpha t(NW)": 0.01537,
+        "Beta": 0.73775,
+        "Beta t(NW)": 15.407615,
+        "Turnover/yr": 2.732308
+      },
+      "SPY \u00b7 Out-of-sample 2016-2026": {
+        "CAGR": 0.142338,
+        "Vol": 0.149896,
+        "Sharpe": 0.813228,
+        "Sortino": 1.283976,
+        "MaxDD": -0.239272,
+        "Skew": -0.390083,
+        "Months": 131.0
+      },
+      "Walk-forward (grid re-chosen yearly) \u00b7 OOS 2011-2026": {
+        "CAGR": 0.102208,
+        "Vol": 0.119183,
+        "Sharpe": 0.743097,
+        "Sortino": 1.170041,
+        "MaxDD": -0.18396,
+        "Skew": -0.271163,
+        "Months": 191.0,
+        "Alpha(ann)": 0.010407,
+        "Alpha t(NW)": 0.504532,
+        "Beta": 0.639513,
+        "Beta t(NW)": 9.553851
+      },
+      "SPY \u00b7 2011-2026": {
+        "CAGR": 0.13663,
+        "Vol": 0.140195,
+        "Sharpe": 0.874048,
+        "Sortino": 1.411041,
+        "MaxDD": -0.239272,
+        "Skew": -0.31503,
+        "Months": 191.0
+      }
+    },
+    "walk_forward_choices": [
+      {
+        "year": 2011,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 0.803328,
+        "test_return": 0.20185
+      },
+      {
+        "year": 2012,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 0.942143,
+        "test_return": 0.106119
+      },
+      {
+        "year": 2013,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 0.940311,
+        "test_return": 0.237271
+      },
+      {
+        "year": 2014,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 1.056119,
+        "test_return": 0.136432
+      },
+      {
+        "year": 2015,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 1.08376,
+        "test_return": -0.104054
+      },
+      {
+        "year": 2016,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 0.90062,
+        "test_return": -0.005839
+      },
+      {
+        "year": 2017,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.850855,
+        "test_return": 0.191057
+      },
+      {
+        "year": 2018,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.928274,
+        "test_return": -0.000391
+      },
+      {
+        "year": 2019,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 5,
+        "train_sharpe": 0.84609,
+        "test_return": 0.093432
+      },
+      {
+        "year": 2020,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.87398,
+        "test_return": 0.247615
+      },
+      {
+        "year": 2021,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.909256,
+        "test_return": 0.241717
+      },
+      {
+        "year": 2022,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.970184,
+        "test_return": -0.076334
+      },
+      {
+        "year": 2023,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.831775,
+        "test_return": 0.14981
+      },
+      {
+        "year": 2024,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.828349,
+        "test_return": 0.094323
+      },
+      {
+        "year": 2025,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.811262,
+        "test_return": 0.186742
+      },
+      {
+        "year": 2026,
+        "lookback": 3,
+        "skip": 0,
+        "top_n": 7,
+        "train_sharpe": 0.837646,
+        "test_return": 0.016236
+      }
+    ],
+    "period": [
+      "2006-01-31",
+      "2026-11-30"
+    ]
+  },
+  "portfolio": {
+    "table": {
+      "Equal weight": {
+        "CAGR": 0.087721,
+        "Vol": 0.129307,
+        "Sharpe": 0.606125,
+        "Sortino": 0.895016,
+        "MaxDD": -0.39445,
+        "Skew": -0.648687,
+        "Months": 227.0,
+        "Turnover/yr": 0.0
+      },
+      "Min-var (sample)": {
+        "CAGR": 0.05569,
+        "Vol": 0.071089,
+        "Sharpe": 0.596097,
+        "Sortino": 0.911503,
+        "MaxDD": -0.177582,
+        "Skew": -0.2423,
+        "Months": 227.0,
+        "Turnover/yr": 0.21005
+      },
+      "Min-var (Ledoit-Wolf)": {
+        "CAGR": 0.055781,
+        "Vol": 0.071258,
+        "Sharpe": 0.596113,
+        "Sortino": 0.910578,
+        "MaxDD": -0.179283,
+        "Skew": -0.248169,
+        "Months": 227.0,
+        "Turnover/yr": 0.208435
+      },
+      "Max-Sharpe (sample)": {
+        "CAGR": 0.06298,
+        "Vol": 0.089997,
+        "Sharpe": 0.566957,
+        "Sortino": 0.83555,
+        "MaxDD": -0.247855,
+        "Skew": -0.493295,
+        "Months": 227.0,
+        "Turnover/yr": 1.622361
+      },
+      "Max-Sharpe (Ledoit-Wolf)": {
+        "CAGR": 0.063995,
+        "Vol": 0.090816,
+        "Sharpe": 0.573163,
+        "Sortino": 0.847411,
+        "MaxDD": -0.249685,
+        "Skew": -0.477681,
+        "Months": 227.0,
+        "Turnover/yr": 1.584449
+      },
+      "Risk parity (LW)": {
+        "CAGR": 0.068886,
+        "Vol": 0.084873,
+        "Sharpe": 0.660391,
+        "Sortino": 0.9831,
+        "MaxDD": -0.19753,
+        "Skew": -0.549423,
+        "Months": 227.0,
+        "Turnover/yr": 0.093038
+      }
+    },
+    "period": [
+      "2008-01-31",
+      "2026-11-30"
+    ]
+  },
+  "options": {
+    "bs_call": 10.450584,
+    "bs_put": 5.573526,
+    "mc_200k_antithetic": {
+      "price": 10.427611,
+      "stderr": 0.023236
+    },
+    "variance_reduction_200k": 2.004533,
+    "american_put_crr_1000": 6.089595,
+    "european_put_crr_1000": 5.571527
+  },
+  "volatility": {
+    "table": {
+      "GARCH(1,1)": {
+        "QLIKE": 0.713431,
+        "MSE(var)": 14.621668,
+        "Corr(fwd 21d RV)": 0.577564,
+        "RMSE(fwd 21d RV, ann %)": 8.140339,
+        "VaR99 exceed %": 0.016365,
+        "VaR99 Kupiec p": 0.000199,
+        "VaR99 Christoffersen p": 0.026832,
+        "ES99 ratio": 1.008384,
+        "VaR95 exceed %": 0.069179,
+        "VaR95 Kupiec p": 0.0,
+        "VaR95 Christoffersen p": 0.852503,
+        "ES95 ratio": 1.005551
+      },
+      "GJR-GARCH(1,1)": {
+        "QLIKE": 0.686987,
+        "MSE(var)": 14.729922,
+        "Corr(fwd 21d RV)": 0.592414,
+        "RMSE(fwd 21d RV, ann %)": 8.381787,
+        "VaR99 exceed %": 0.013885,
+        "VaR99 Kupiec p": 0.019166,
+        "VaR99 Christoffersen p": 0.806515,
+        "ES99 ratio": 1.058382,
+        "VaR95 exceed %": 0.06546,
+        "VaR95 Kupiec p": 1.6e-05,
+        "VaR95 Christoffersen p": 0.84167,
+        "ES95 ratio": 1.002355
+      },
+      "EWMA \u03bb=0.94 (normal)": {
+        "QLIKE": 0.789281,
+        "MSE(var)": 16.648224,
+        "Corr(fwd 21d RV)": 0.518416,
+        "RMSE(fwd 21d RV, ann %)": 8.513318,
+        "VaR99 exceed %": 0.023556,
+        "VaR99 Kupiec p": 0.0,
+        "VaR99 Christoffersen p": 0.031565,
+        "ES99 ratio": 1.22897,
+        "VaR95 exceed %": 0.059013,
+        "VaR95 Kupiec p": 0.010566,
+        "VaR95 Christoffersen p": 0.406241,
+        "ES95 ratio": 1.188634
+      }
+    },
+    "period": [
+      "2010-11-16",
+      "2026-11-30"
+    ],
+    "n_days": 4033,
+    "gjr_full_params": {
+      "mu": 0.067875,
+      "omega": 0.022594,
+      "alpha[1]": 0.0,
+      "gamma[1]": 0.241867,
+      "beta[1]": 0.859437,
+      "nu": 5.864095
+    }
+  },
+  "pairs": {
+    "table": {
+      "In-sample (formation data, 5 bps)": {
+        "CAGR": 0.016781,
+        "Vol": 0.009443,
+        "Sharpe": 1.767009,
+        "Sortino": 3.61126,
+        "MaxDD": -0.008512,
+        "Skew": 3.788101,
+        "Periods": 3276.0
+      },
+      "Out-of-sample (5 bps)": {
+        "CAGR": -0.001131,
+        "Vol": 0.01585,
+        "Sharpe": -0.063442,
+        "Sortino": -0.089479,
+        "MaxDD": -0.07666,
+        "Skew": -0.415402,
+        "Periods": 3245.0
+      },
+      "Out-of-sample (0 bps)": {
+        "CAGR": 0.000166,
+        "Vol": 0.015856,
+        "Sharpe": 0.018373,
+        "Sortino": 0.026038,
+        "MaxDD": -0.067845,
+        "Skew": -0.384789,
+        "Periods": 3245.0
+      }
+    },
+    "period": [
+      "2014-01-06",
+      "2026-11-30"
+    ],
+    "pair_counts": {
+      "MA/V": 8,
+      "EWA/EWC": 4,
+      "(none passed)": 4,
+      "CVX/XOM": 4,
+      "YUM/MCD": 3,
+      "JPM/BAC": 3,
+      "KO/PEP": 3,
+      "GLD/GDX": 3,
+      "V/MA": 3,
+      "GDX/GLD": 2
+    },
+    "mean_half_life_days": 13.327283
+  },
+  "fx": {
+    "table": {
+      "Carry \u00b7 In-sample": {
+        "CAGR": 0.045961,
+        "Vol": 0.076182,
+        "Sharpe": 0.629209,
+        "Sortino": 0.920659,
+        "MaxDD": -0.280552,
+        "Skew": -0.878342,
+        "Months": 167.0
+      },
+      "Carry \u00b7 Out-of-sample": {
+        "CAGR": 0.013722,
+        "Vol": 0.060449,
+        "Sharpe": 0.255734,
+        "Sortino": 0.362501,
+        "MaxDD": -0.127495,
+        "Skew": -0.393734,
+        "Months": 167.0
+      },
+      "Carry \u00b7 Full": {
+        "CAGR": 0.029715,
+        "Vol": 0.068824,
+        "Sharpe": 0.460547,
+        "Sortino": 0.666052,
+        "MaxDD": -0.280552,
+        "Skew": -0.675946,
+        "Months": 334.0
+      },
+      "FX trend \u00b7 In-sample": {
+        "CAGR": 0.032048,
+        "Vol": 0.069287,
+        "Sharpe": 0.490219,
+        "Sortino": 0.790017,
+        "MaxDD": -0.158892,
+        "Skew": 0.005299,
+        "Months": 155.0
+      },
+      "FX trend \u00b7 Out-of-sample": {
+        "CAGR": -0.004398,
+        "Vol": 0.065522,
+        "Sharpe": -0.034755,
+        "Sortino": -0.050441,
+        "MaxDD": -0.199276,
+        "Skew": 0.186587,
+        "Months": 167.0
+      },
+      "FX trend \u00b7 Full": {
+        "CAGR": 0.012982,
+        "Vol": 0.067459,
+        "Sharpe": 0.224864,
+        "Sortino": 0.343785,
+        "MaxDD": -0.231538,
+        "Skew": 0.103617,
+        "Months": 322.0
+      },
+      "PPP reversion \u00b7 In-sample": {
+        "CAGR": 0.003858,
+        "Vol": 0.044397,
+        "Sharpe": 0.108619,
+        "Sortino": 0.172162,
+        "MaxDD": -0.12294,
+        "Skew": 0.652935,
+        "Months": 108.0
+      },
+      "PPP reversion \u00b7 Out-of-sample": {
+        "CAGR": -0.00039,
+        "Vol": 0.042433,
+        "Sharpe": 0.011878,
+        "Sortino": 0.016969,
+        "MaxDD": -0.137287,
+        "Skew": 0.063322,
+        "Months": 150.0
+      },
+      "PPP reversion \u00b7 Full": {
+        "CAGR": 0.001386,
+        "Vol": 0.043185,
+        "Sharpe": 0.05353,
+        "Sortino": 0.079697,
+        "MaxDD": -0.137287,
+        "Skew": 0.328687,
+        "Months": 258.0
+      },
+      "Carry + Trend \u00b7 In-sample": {
+        "CAGR": 0.060306,
+        "Vol": 0.079872,
+        "Sharpe": 0.774671,
+        "Sortino": 1.223591,
+        "MaxDD": -0.190429,
+        "Skew": -0.464797,
+        "Months": 131.0
+      },
+      "Carry + Trend \u00b7 Out-of-sample": {
+        "CAGR": 0.011801,
+        "Vol": 0.066134,
+        "Sharpe": 0.210425,
+        "Sortino": 0.29891,
+        "MaxDD": -0.143235,
+        "Skew": -0.230926,
+        "Months": 167.0
+      },
+      "Carry + Trend \u00b7 Full": {
+        "CAGR": 0.032844,
+        "Vol": 0.072693,
+        "Sharpe": 0.481455,
+        "Sortino": 0.723696,
+        "MaxDD": -0.190429,
+        "Skew": -0.310644,
+        "Months": 298.0
+      }
+    },
+    "crash_2008": {
+      "Carry": {
+        "Crisis MaxDD": -0.263024,
+        "Worst month": -0.105193,
+        "Worst month date": "2008-10-31"
+      },
+      "FX trend": {
+        "Crisis MaxDD": -0.06443,
+        "Worst month": -0.029311,
+        "Worst month date": "2009-05-31"
+      },
+      "Carry + Trend": {
+        "Crisis MaxDD": -0.166535,
+        "Worst month": -0.068637,
+        "Worst month date": "2008-09-30"
+      }
+    },
+    "ppp_half_life_years": {
+      "EUR": 2.998348,
+      "JPY": 3.803601,
+      "GBP": 3.103688,
+      "CHF": 1.947871,
+      "CAD": 3.317652,
+      "AUD": 3.451833,
+      "NZD": 2.843281,
+      "NOK": 5.253165,
+      "SEK": 3.979574
+    },
+    "strategy_corr": {
+      "Carry": {
+        "Carry": 1.0,
+        "Trend": -0.069,
+        "PPP": 0.082,
+        "Carry+Trend": 0.676,
+        "SPY": 0.526
+      },
+      "Trend": {
+        "Carry": -0.069,
+        "Trend": 1.0,
+        "PPP": -0.688,
+        "Carry+Trend": 0.665,
+        "SPY": -0.192
+      },
+      "PPP": {
+        "Carry": 0.082,
+        "Trend": -0.688,
+        "PPP": 1.0,
+        "Carry+Trend": -0.427,
+        "SPY": 0.294
+      },
+      "Carry+Trend": {
+        "Carry": 0.676,
+        "Trend": 0.665,
+        "PPP": -0.427,
+        "Carry+Trend": 1.0,
+        "SPY": 0.245
+      },
+      "SPY": {
+        "Carry": 0.526,
+        "Trend": -0.192,
+        "PPP": 0.294,
+        "Carry+Trend": 0.245,
+        "SPY": 1.0
+      }
+    },
+    "periods": {
+      "Carry": [
+        "1999-02-28",
+        "2026-11-30"
+      ],
+      "FX trend": [
+        "2000-02-29",
+        "2026-11-30"
+      ],
+      "PPP reversion": [
+        "2004-01-31",
+        "2025-06-30"
+      ],
+      "Carry + Trend": [
+        "2002-02-28",
+        "2026-11-30"
+      ]
+    }
+  }
+}

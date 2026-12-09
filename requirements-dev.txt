@@ -1,0 +1,7 @@
+# Tests, report charts, data refresh and screenshots (not needed by the deployed app)
+-r requirements.txt
+pytest==9.2.0
+matplotlib==3.11.2
+yfinance==1.8.0
+requests==2.34.2
+playwright==1.65.3

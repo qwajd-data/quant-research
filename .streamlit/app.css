@@ -1,0 +1,60 @@
+/* Shared layout for Quant Research Lab. Theme tokens live in config.toml. */
+
+.stApp h1 {
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+}
+
+.stApp h2, .stApp h3 {
+  letter-spacing: -0.01em;
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+  font-variant-numeric: tabular-nums;
+}
+
+[data-testid="stMetric"] {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+/* Streamlit fades captions with opacity 0.6, which fails WCAG AA on white. */
+[data-testid="stCaptionContainer"] {
+  opacity: 1 !important;
+  color: #4a5562 !important;
+}
+
+[data-testid="stCaptionContainer"] p,
+[data-testid="stCaptionContainer"] span {
+  color: #4a5562 !important;
+}
+
+[data-testid="stCaptionContainer"] a {
+  color: #1f4e79 !important;
+}
+
+div[data-testid="stSidebar"] .stSlider label,
+div[data-testid="stSidebar"] .stSelectbox label,
+div[data-testid="stSidebar"] .stNumberInput label,
+div[data-testid="stSidebar"] .stMultiSelect label,
+div[data-testid="stSidebar"] .stRadio label,
+div[data-testid="stSidebar"] .stCheckbox label {
+  font-weight: 500;
+}
+
+.stPageLink a {
+  font-weight: 600;
+}
+
+/* Keep keyboard focus visible on Streamlit controls. */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[role="slider"]:focus-visible,
+[data-baseweb="select"]:focus-within {
+  outline: 2px solid #1f4e79;
+  outline-offset: 2px;
+}

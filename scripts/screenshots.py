@@ -11,7 +11,7 @@ URL = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8501"
 OUT = Path(sys.argv[2] if len(sys.argv) > 2 else "../quant-research-screenshots")
 OUT.mkdir(parents=True, exist_ok=True)
 PAGES = [("01-overview", "", "Quant Research Lab"), ("02-momentum", "momentum", "Walk-forward validation"),
-         ("03-portfolio", "portfolio", "Out-of-sample horse race"), ("04-options", "options", "American options"),
+         ("03-portfolio", "portfolio", "Out-of-sample comparison"), ("04-options", "options", "American options"),
          ("05-volatility", "volatility", "Full-sample GJR"), ("06-pairs", "pairs", "Walk-forward: re-screen"),
          ("07-fx", "fx", "PPP: real exchange rates")]
 

@@ -7,3 +7,24 @@ gatherUsageStats = false
 [theme]
 base = "light"
 primaryColor = "#1f4e79"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f8"
+textColor = "#1c2430"
+linkColor = "#1f4e79"
+borderColor = "#d5dbe3"
+dataframeBorderColor = "#d5dbe3"
+dataframeHeaderBackgroundColor = "#f4f6f8"
+font = "sans serif"
+headingFontSizes = ["1.65rem", "1.25rem", "1.08rem", "1rem", "0.95rem", "0.9rem"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+baseRadius = "0.35rem"
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+showSidebarBorder = true
+chartCategoricalColors = ["#1f4e79", "#c45c26", "#3d6b58", "#6b5b8c", "#4a5562", "#2a7f9e"]
+
+[theme.sidebar]
+backgroundColor = "#f7f8fa"
+secondaryBackgroundColor = "#eef1f5"
+headingFontSizes = ["0.95rem", "0.9rem", "0.85rem"]
+paddingTop = "1rem"
